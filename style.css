@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Simhadri Tech Solutions</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav">
+      <div class="brand">
+        <span class="logo"></span>
+        <span>Simhadri Tech Solutions</span>
+      </div>
+      <nav class="menu">
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+        <a class="btn" href="#contact">Request a Call</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-grid">
+        <div class="card">
+          <h1>Cloud & DevOps enablement for modern teams.</h1>
+          <p class="sub">
+            Terraform • AWS • CI/CD • Secure automation — clean, reliable infrastructure that scales.
+          </p>
+          <div style="display:flex; gap:10px; flex-wrap:wrap;">
+            <a class="btn" href="#contact">Talk to us</a>
+            <a class="btn outline" href="/about">Learn more</a>
+          </div>
+          <div class="badges">
+            <span class="badge">Terraform modules</span>
+            <span class="badge">AWS landing zones</span>
+            <span class="badge">Pipeline hardening</span>
+            <span class="badge">Cost optimization</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2 style="margin:0 0 10px;">Quick facts</h2>
+          <p class="small">
+            📍 Frisco, TX <br/>
+            ✅ Fast turnaround for small/medium projects <br/>
+            🔒 Security-first automation <br/>
+            🤝 Clear documentation + handoff
+          </p>
+          <div style="height:10px"></div>
+          <p class="small"><b>Email:</b> contact@YOURDOMAIN.com<br/>
+          <b>Phone:</b> (xxx) xxx-xxxx</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <h2>Services</h2>
+      <div class="grid3">
+        <div class="card item">
+          <h3>Terraform & IaC</h3>
+          <p>Standardize infra with reusable modules, safe deployments, and clean state management.</p>
+        </div>
+        <div class="card item">
+          <h3>AWS Foundations</h3>
+          <p>Accounts, IAM guardrails, VPC design, logging, and operational readiness.</p>
+        </div>
+        <div class="card item">
+          <h3>CI/CD & Automation</h3>
+          <p>Pipeline improvements, secrets handling, reliability checks, and repeatable releases.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="split">
+        <div class="card">
+          <h2 style="margin-top:0;">Why Simhadri</h2>
+          <p class="small">
+            We focus on clarity: simple architecture, documented decisions, and low-risk changes.
+            You’ll know what was built, why it was built, and how to operate it.
+          </p>
+        </div>
+        <div class="card">
+          <h2 style="margin-top:0;">Typical outcomes</h2>
+          <p class="small">
+            ✅ Faster delivery with fewer outages<br/>
+            ✅ Predictable Terraform runs + standards<br/>
+            ✅ Lower cloud waste through governance<br/>
+            ✅ Easier onboarding for new engineers
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <div class="card">
+        <p class="small" style="margin:0">
+          Email: <b>contact@YOURDOMAIN.com</b> <br/>
+          Location: <b>Frisco, TX</b> <br/>
+          Tell us what you need (Terraform, AWS, pipelines) and your timeline.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      © <span id="y"></span> Simhadri Tech Solutions. All rights reserved.
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
